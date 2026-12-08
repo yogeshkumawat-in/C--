@@ -24,12 +24,38 @@ public:
         cout<<"Green leaves and water is ready "<<endl;
     }
     void brew() override {
-        cout<<"Tea brewed"<<endl;
+        cout<<"Green Tea brewed"<<endl;
 
     }
     void serve() override {
-        cout<<"Tea served "<<endl;
+        cout<<"Green Tea served "<<endl;
         
     }
 
 };
+
+class Masala_tea:public Tea{
+public:
+    void prepare_ingredients() override {
+        cout<<"Masala, Green leaves and water is ready "<<endl;
+    }
+    void brew() override {
+        cout<<"Masala Tea brewed"<<endl;
+
+    }
+    void serve() override {
+        cout<<"Masala Tea served "<<endl;
+        
+    }
+
+};
+
+
+int main(){
+    Masala_tea masala_tea;
+    Green_tea green_tea;
+    masala_tea.maketea();
+    green_tea.maketea();
+
+    return 0;
+}
