@@ -1,0 +1,97 @@
+#include <iostream>
+#include <string>
+#include <vector>
+#include <ctime>
+#include <map>
+#include <set>
+#include <deque>
+#include <list>
+#include <unordered_map>
+#include <unordered_set>
+using namespace std;
+
+struct Product {
+    int Product_Id;
+    string Product_name;
+    string Product_category;
+};
+struct Order {
+    int Order_Id;
+    string Order_Id;
+    int Order_Quantity;
+    time_t Order_Date;
+};
+struct Customer {
+    string Customer_Name;
+    double Customer_Contact;
+    string Customer_Location;
+};
+
+int main(){
+    vector<Product> Products = {
+        {101,"Laptop","Electronics"},
+        {102,"Mobile phone","Electronics"},
+        {103,"Coffee Maker","Kitchen Appliance"},
+        {104,"Blender ","Kitchen Appliance"},
+        {105,"Laptop Stand","Accessories"},
+    };
+
+    deque<string> Recent_Customers = {"C001","C002","C003"};
+    Recent_Customers.push_back("C004");
+    Recent_Customers.push_back("C005");
+    
+    list<Order> Order_History;
+    Order_History.push_back({1,"101",6,time(0)}); 
+    Order_History.push_back({2,"102",20,time(0)}); 
+    Order_History.push_back({3,"103",34,time(0)}); 
+    Order_History.push_back({4,"104",22,time(0)}); 
+    Order_History.push_back({5,"105",8,time(0)}); 
+
+    list<Customer> Customer_Details;
+    Customer_Details.push_back({"Yogesh Kumawat",9654983732,"Indore"});
+    Customer_Details.push_back({"Ayush Kumawat",9859894847,"Bhopal"});
+    Customer_Details.push_back({"Kartik Kumawat",9858574895,"Rewa"});
+
+
+    set<string> Categories;
+    for(const auto &product:Products){
+        Categories.insert(product.Product_category);
+    }
+
+    map<int,int> Product_stock = {
+        {101,20},
+        {102,5},
+        {103,32},
+        {104,22},
+        {105,4},
+    };
+
+    multimap<string,Order> Customer_Order;
+    for(const auto &order:Order_History){
+        Customer_Order.emplace(order.Order_Date, order);
+    }
+    unordered_map<string,string> Customer_Data = {
+        {"C001","Allice"},
+        {"C002","Rampal"},
+        {"C003","Ghanshyam"},
+        {"C004","Ravi"},
+        {"C005","Raghav"},
+
+    };
+
+    unordered_set<int> Unique_Product_Ids;
+    for(const auto &Product: Products){
+        Unique_Product_Ids.insert(Product.Product_Id);
+
+    }
+
+    // 1. Products (vector<Product>)
+    cout << "--- Products ---\n";
+    for (const auto& p : Products) {
+        cout << "ID: " << p.Product_Id
+            << ", Name: " << p.Product_name
+            << ", Category: " << p.Product_category << '\n';
+}
+
+    return 0;
+} 
