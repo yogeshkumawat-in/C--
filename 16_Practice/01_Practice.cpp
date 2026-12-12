@@ -3,7 +3,7 @@
 using namespace std;
 
 int main(){
-    double N;
+    int N;
     cout<<"Enter the value of N : ";
     cin>>N;
     double sum_N = 0;
