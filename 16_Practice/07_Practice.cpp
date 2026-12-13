@@ -5,11 +5,11 @@ using namespace std;
 #include <vector>
 
 int main(){
-    string Number;
+    string Num;
     int count = 0;
     cout<<"Enter the number : ";
-    cin>>Number;
-    int a = Number.length();
+    cin>>Num;
+    int a = Num.length();
     cout<<a;
     return 0;
 }

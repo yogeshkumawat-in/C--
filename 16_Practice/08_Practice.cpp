@@ -3,16 +3,16 @@
 using namespace std;
 
 int main() {
-    float n;
+    float num;
     cout << "Enter the value of n: ";
-    cin >> n;
+    cin >> num;
 
     int count = 0;
 
     do {
-        n = n / 10;
+        num = num / 10;
         count++;
-    } while (n != 0); // Use != 0 so negative numbers also work!
+    } while (num != 0); // Use != 0 so negative numbers also work!
 
     cout << "The digits in the number are: " << count << endl;
 

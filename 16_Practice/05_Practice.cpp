@@ -3,14 +3,14 @@
 using namespace std;
 
 int main(){
-    int N;
-    cout<<"Enter the value of N : ";
-    cin>>N;
+    int Num;
+    cout<<"Enter the value of Num : ";
+    cin>>Num;
     int Factorial = 1;
-    for(N;N>0;N--){
-        Factorial = Factorial*N;
+    for(Num;Num>0;Num--){
+        Factorial = Factorial*Num;
     }
-    cout<<"The factorial of the N is : "<<Factorial;
+    cout<<"The factorial of the Num is : "<<Factorial;
 
     return 0;
 }

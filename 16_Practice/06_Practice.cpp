@@ -3,11 +3,11 @@
 using namespace std;
 
 int main (){
-    int N;
+    int Num;
     int Sum_N = 0;
     cout<<"Enter the value of N : ";
-    cin>>N;
-    for(int i =0;i<=N;i++){
+    cin>>Num;
+    for(int i =0;i<=Num;i++){
         if(i%3 == 0 || i%5==0){
             Sum_N = Sum_N+i;
         }else{
