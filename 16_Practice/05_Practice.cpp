@@ -1,6 +1,7 @@
 // To calculate the factorial of a number 
 #include <iostream>
 using namespace std;
+#include <string>
 
 int main(){
     int Num;
