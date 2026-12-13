@@ -16,7 +16,7 @@ int main (){
 
     }
 
-    cout<<"The sum of Numbers divisible by 3 or 5 is : "<<Sum_N;
+    cout<<"The sum of Numbers divisible by 3 or 5 is = "<<Sum_N;
 
     return 0;
 }
