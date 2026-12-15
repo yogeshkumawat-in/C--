@@ -36,6 +36,6 @@ int main(){
         }
         
     }
-    cout << "Max digit: " << max_digit << "\n";
+    cout << "Max digit is : " << max_digit << "\n";
     return 0;
 }
