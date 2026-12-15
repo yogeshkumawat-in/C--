@@ -19,8 +19,8 @@ int main(){
         }
         N = N/10;
     }
-    cout<<"The number of even numbers are  = "<<count_even<<endl;;
-    cout<<"The number of odd numbers are  = "<<count_odd;
+    cout<<"The number of even numbers are  : "<<count_even<<endl;;
+    cout<<"The number of odd numbers are  :  "<<count_odd;
 
     return 0;
 }
