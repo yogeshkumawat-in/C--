@@ -18,6 +18,6 @@ int main(){
     if(Exponent==0){
         result = 1;
     }
-    cout<<"THe desired output is : "<<result;
+    cout<<"The desired output is : "<<result;
     return 0;
 }
